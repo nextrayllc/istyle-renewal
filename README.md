@@ -2,6 +2,12 @@
 
 現行サイト（https://www.istyle-fun.com/ ※現在 403）の内容・素材を Wayback Machine（2026年7月・8月のスナップショット）から復元し、テイストを引き継いだうえで再設計したもの。
 
+## 公開URL（GitHub Pages）
+- サイト: https://nextrayllc.github.io/istyle-renewal/
+- リポジトリ: https://github.com/nextrayllc/istyle-renewal
+- `main` に push すると `.github/workflows/pages.yml` が `site/` を自動で公開
+- 確認用のため全ページ `noindex`（検索エンジンに載せない）。本番では `build.py` の `PREVIEW = False` にして再ビルド
+
 ## 開き方
 - `site/index.html` をブラウザで開く（静的HTML、ビルド不要で閲覧可）
 - ローカルサーバー推奨: `cd site && python -m http.server 8791` → http://127.0.0.1:8791/
