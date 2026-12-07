@@ -1,0 +1,127 @@
+<section class="page-hero page-hero--short" style="--page:#D9958C" aria-labelledby="page-title">
+  <div class="container grid12 page-hero__grid">
+    <h1 class="page-hero__title" id="page-title" data-reveal>お問い合わせ</h1>
+    <div class="page-hero__text">
+      <ol class="crumb" aria-label="パンくずリスト"><li><a href="{{R}}index.html">Home</a></li><li aria-current="page">Contact</li></ol>
+      <p class="page-hero__en" data-reveal><i></i>Contact</p>
+      <p class="page-hero__lead display lines"><span class="line"><span>お気に入りの一着のこと、</span></span><span class="line"><span>お聞かせください。</span></span></p>
+      <p class="page-hero__desc" data-reveal>修繕・メンテナンス、リメイク・制作のご相談はこちらのフォームから。お問い合わせ内容を確認後、こちらからご連絡いたします。</p>
+    </div>
+    <div class="page-hero__mirror mirror" data-reveal style="--d:150">
+      <div class="mirror__frame"><img class="chara" src="{{R}}assets/img/chara-maid.webp" alt="" width="546" height="665" decoding="async" fetchpriority="high"></div>
+      <div class="stamp" aria-hidden="true">{{RING:ring-stamp:CONTACT · I-STYLE · NIIGATA · }}{{I:xst}}</div>
+    </div>
+  </div>
+</section>
+
+<section class="sub-sec" aria-label="お問い合わせフォーム" style="padding-top:0">
+  <div class="container grid12 contact-grid">
+    <div class="contact-form">
+      <ol class="form-steps" id="form-top" aria-label="入力ステップ">
+        <li class="is-current"><span>01</span>入力</li>
+        <li><span>02</span>確認</li>
+        <li><span>03</span>送信完了</li>
+      </ol>
+
+      <form class="form-panel" data-panel="input" data-form novalidate>
+        <div class="form__row" data-field="type" role="radiogroup" aria-labelledby="f-type-label" aria-required="true">
+          <p class="form__label" id="f-type-label">ご相談の種類<span class="badge badge--req">必須</span></p>
+          <div class="choice-group">
+            <label class="choice"><input type="radio" name="type" value="repair" data-label="修繕・メンテナンスについて" required><span class="choice__box"><span class="choice__en">Repair</span><span class="choice__jp">修繕・メンテナンスについて</span></span></label>
+            <label class="choice"><input type="radio" name="type" value="remake" data-label="リメイク・制作について"><span class="choice__box"><span class="choice__en">Remake</span><span class="choice__jp">リメイク・制作について</span></span></label>
+          </div>
+          <p class="form__error" role="alert"></p>
+        </div>
+
+        <div class="form__row" data-field="name">
+          <label class="form__label" for="f-name">お名前<span class="badge badge--req">必須</span></label>
+          <input class="input" id="f-name" name="name" type="text" autocomplete="name" placeholder="例）新潟 花子" required>
+          <p class="form__error" role="alert"></p>
+        </div>
+
+        <div class="form__row" data-field="email">
+          <label class="form__label" for="f-email">メールアドレス<span class="badge badge--req">必須</span></label>
+          <input class="input" id="f-email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="例）info@example.com" required>
+          <p class="form__error" role="alert"></p>
+        </div>
+
+        <div class="form__row" data-field="tel">
+          <label class="form__label" for="f-tel">電話番号<span class="badge badge--req">必須</span></label>
+          <input class="input" id="f-tel" name="tel" type="tel" autocomplete="tel" inputmode="tel" placeholder="例）025-284-1157" required>
+          <p class="form__error" role="alert"></p>
+        </div>
+
+        <div class="form__row" data-field="message">
+          <label class="form__label" for="f-message">お問い合わせ内容<span class="badge badge--opt">任意</span></label>
+          <textarea class="textarea" id="f-message" name="message" placeholder="衣装の状態やご要望、ご希望の時期などをご記入ください。写真がある場合はその旨もお書き添えください。"></textarea>
+          <p class="form__hint">作品名・キャラクター名、素材、ご予算、使用予定のイベント日などがわかると、より具体的にご提案できます。</p>
+        </div>
+
+        <div class="privacy">
+          <div class="privacy__box" tabindex="0" role="region" aria-label="プライバシーポリシー">
+            <h3>プライバシーポリシー</h3>
+            <p>I-style（以降弊社）では、個人情報を厳重に管理するために、以下の内容を実施します。</p>
+            <p>・個人情報は、弊社の個人情報マニュアルや内部規定に従って適正に管理します。<br>
+            ・個人情報は、以下の目的で使用いたします。<br>
+            （１）当社サービスの提供・運営のため<br>
+            （２）お問い合わせに対する回答のため<br>
+            （３）上記の利用目的に付随する目的<br>
+            ・個人情報は、処理のために弊社の基準を満たす委託先に業務委託することがあります。なお委託先以外の第三者に対しては、個人情報を提供いたしません。<br>
+            ・個人情報は、ご本人様確認の上、開示・訂正等を行います。ただし、委託業務でお預かりしている個人情報については、委託元に確認した上で対応いたします。<br>
+            ・個人情報を与えていただくことは任意ですが、個人情報が誤っていた場合は、適切なサービスを提供できないことがあります。<br>
+            ・本ポリシーに関するお問い合わせは、以下の連絡先までご連絡ください。</p>
+            <p>I-style<br>TEL 025-263-1373 / FAX 025-261-7175</p>
+          </div>
+          <div class="agree" data-field="agree">
+            <label><input type="checkbox" name="agree" required>プライバシーポリシーに同意する</label>
+            <p class="form__error" role="alert"></p>
+          </div>
+        </div>
+
+        <div class="form__submit">
+          <button class="btn btn--lg btn--wide" type="submit">入力内容を確認する<span class="btn__arrow">{{I:arrow}}</span></button>
+        </div>
+      </form>
+
+      <div class="form-panel" data-panel="confirm" hidden>
+        <dl class="confirm-table">
+          <div><dt>ご相談の種類</dt><dd data-confirm="type"></dd></div>
+          <div><dt>お名前</dt><dd data-confirm="name"></dd></div>
+          <div><dt>メールアドレス</dt><dd data-confirm="email"></dd></div>
+          <div><dt>電話番号</dt><dd data-confirm="tel"></dd></div>
+          <div><dt>お問い合わせ内容</dt><dd data-confirm="message"></dd></div>
+        </dl>
+        <div class="form__submit">
+          <button class="btn btn--line btn--back btn--lg" type="button" data-back>入力画面に戻る<span class="btn__arrow">{{I:arrow}}</span></button>
+          <button class="btn btn--lg btn--wide" type="button" data-send>この内容で送信する<span class="btn__arrow">{{I:arrow}}</span></button>
+        </div>
+        <p class="demo-note">※ デザインモックのため、実際には送信されません。</p>
+      </div>
+
+      <div class="form-panel thanks" data-panel="thanks" hidden>
+        <p class="eyebrow" style="color:var(--brick)">Thank you</p>
+        <p class="display">お問い合わせありがとうございます。</p>
+        <p>お問い合わせ内容を確認後、I-styleよりメールにてご連絡いたします。<br>今しばらくお待ちください。</p>
+        <div class="form__submit"><a class="btn btn--lg" href="{{R}}index.html">トップページへ<span class="btn__arrow">{{I:arrow}}</span></a></div>
+      </div>
+    </div>
+
+    <aside class="contact-aside" aria-label="お電話でのお問い合わせ">
+      <div class="aside-card" data-reveal>
+        <span class="eyebrow">Tel</span>
+        <a class="aside-card__tel" href="tel:0120298354">0120-298-354</a>
+        <p>フリーダイヤル<br>TEL/FAX 025-284-1157</p>
+      </div>
+      <div class="aside-card" data-reveal style="--d:100">
+        <span class="eyebrow">Flow</span>
+        <ol>
+          <li><span>01</span>お問い合わせ</li>
+          <li><span>02</span>お打ち合わせ・ご提案</li>
+          <li><span>03</span>修繕・製作（料金50%を先にご入金）</li>
+          <li><span>04</span>発送（到着後14日以内に残金）</li>
+        </ol>
+      </div>
+      <a class="link-arrow" href="{{R}}faq/index.html" data-reveal style="--d:200">よくある質問を見る<span class="link-arrow__circle">{{I:arrow}}</span></a>
+    </aside>
+  </div>
+</section>

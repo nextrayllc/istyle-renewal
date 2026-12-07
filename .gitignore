@@ -1,0 +1,11 @@
+# 調査用・元素材（サイト公開には不要）
+src-assets/
+preview/
+cdx.txt
+contact_sheet.jpg
+halves.jpg
+more.txt
+__pycache__/
+*.pyc
+desktop.ini
+.DS_Store
