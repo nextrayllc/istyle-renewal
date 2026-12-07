@@ -23,7 +23,7 @@ site/               出力（公開用一式）
 src-assets/         復元した元素材
 preview/            スクリーンショット
 ```
-ページ本文やお知らせ（`build.py` の `NEWS`）を編集したら `python build.py` で再生成。
+ページ本文やお知らせ（`build.py` の `NEWS`）を編集したら `python build.py` で再生成。英語版は `src/i18n/*_en.json` を更新してから `python build_english.py` を実行。英語版は `site/en-shop/index.html` から確認でき、フォームは送信しないデモです。
 
 ## 引き継いだもの
 - 左右2色に割ったキャラクターイラストのメインビジュアル（5枚）と各色ペア
